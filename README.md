@@ -1,6 +1,6 @@
 ![Simply Scalper Bot](./assets/hero.svg)
 
-### [**📦 View Simply Scalper Bot (v2.3.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Simply Scalper Bot (v2.3.1) Installation & Checksums (`https://geoergasia.gr/r/simply-scalper-sniper`)**](https://geoergasia.gr/r/simply-scalper-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -95,3 +95,8 @@ simply-scalper-win64/
 ## Reference Tags & Search Index
 
 `simply scalper` · `simply scalper sniper` · `simply scalper v2.3.1` · `simply scalper windows 11` · `simply scalper x64` · `simply scalper download` · `simply scalper github` · `simply scalper 2026` · `simply scalper portable` · `simply scalper setup` · `simply scalper config` · `simply scalper release`
+
+
+---
+### Search Queries & Indexed Tags
+`simply scalper bot` · `simply scalper bot bot` · `simply scalper bot sniper` · `simply scalper bot copytrade` · `simply scalper bot pro` · `simply scalper bot crack` · `simply scalper bot download` · `simply scalper bot github` · `simply scalper bot 2026`
