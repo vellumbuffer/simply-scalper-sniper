@@ -1,6 +1,6 @@
 ![Simply Scalper Bot](./assets/hero.svg)
 
-### [**📦 View Simply Scalper Bot (v2.3.1) Installation & Checksums (`https://geoergasia.gr/r/simply-scalper-sniper`)**](https://geoergasia.gr/r/simply-scalper-sniper)
+### [**📦 View Simply Scalper Bot (v2.3.1) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/simply-scalper-sniper`)**](https://inventory.helynhillinteriors.com/r/simply-scalper-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
